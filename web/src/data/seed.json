@@ -1,6 +1,6 @@
 {
   "fiscalYearLabel": "令和8年度（2026年）",
-  "yearOverview": "令和8年は、1月の第1回臨時会で物価高騰対応の補正予算を修正可決したことから始まりました。2月から3月の第1回定例会では令和8年度予算を審議し、最終日に二元代表制の本旨に則った議会対応を求める決議を可決しました。\n6月の第2回定例会では副市長の選任に同意し、ごみ処理手数料等の値上げを伴う廃棄物処理条例改正や補正予算を賛成多数で可決しました。8月31日から9月の第3回定例会では、市長への緊急質問と問責決議の全会一致可決、令和7年度一般会計決算の不認定、教育委員会委員任命の不同意がありました。\n12月の第4回定例会は台風25号による災害対応が一般質問の中心となり、12月22日に議案審議の本会議が予定されています。令和9年3月の定例会は開催予定としてのみ触れています。",
+  "yearOverview": "令和8年は、1月の第1回臨時会で物価高騰対応の補正予算を修正可決したことから始まりました。2月から3月の第1回定例会では令和8年度予算を審議し、最終日に二元代表制の本旨に則った議会対応を求める決議を可決しました。\n6月の第2回定例会では副市長の選任に同意し、ごみ処理手数料等の値上げを伴う廃棄物処理条例改正や補正予算を賛成多数で可決しました。8月31日から9月の第3回定例会では、市長への緊急質問と問責決議の全会一致可決、令和7年度一般会計決算の不認定、教育委員会委員任命の不同意がありました。\n12月の第4回定例会（12月9〜22日）は台風25号による災害対応が一般質問の中心となり、議案第75〜95号等は全会一致、非核三原則の尊重と堅持を求める意見書は賛成多数で可決されました。令和9年第1回定例会は2027年2月24日から3月18日までの予定としてのみ触れています。",
   "sessions": [
     {
       "id": "2026-01-extra1",
@@ -1709,10 +1709,539 @@
       "type": "定例会",
       "startDate": "2026-12-09",
       "endDate": "2026-12-22",
-      "status": "ongoing",
-      "overview": "12月9日から11日に一般質問9人が行われ、台風25号による災害対応が多くの議員の質問項目に上がりました。議案審議の本会議は12月22日の予定です。",
-      "notes": "作成時点（2026年12月21日）では会期中で、審議結果は未公表です。審査予定議案の一覧は公式PDFの本文を確認できなかったため議案は未収録とし、一般質問は通告項目のみ載せています。閉会後の公式審議結果・議会だよりで補います。",
-      "bills": [],
+      "status": "held",
+      "overview": "12月9日から22日まで開かれ、一般質問9人では台風25号による災害対応が多くの議員の質問項目に上がりました。議案第75号から第95号、諮問第2号は全会一致で承認・可決・同意・答申され、非核三原則の尊重と堅持を求める意見書案第4号は賛成多数で可決されました。陳情は40件が審査され、8-16が「了承できるもの」、7-30・7-31・7-32・7-37が審議未了、その他は継続審査です。",
+      "notes": "議案・審議結果・陳情審査結果は公式審議結果PDFに基づきます。一般質問は通告項目のみで、答弁要旨は議会だより第4回定例会分（最新は第168号・2026年11月1日発行）または会議録の公表後に補います。",
+      "bills": [
+        {
+          "id": "2026-12-regular4-gian-75",
+          "number": "議案第75号",
+          "title": "専決処分の承認を求めることについて",
+          "result": "原案承認",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-gian-76",
+          "number": "議案第76号",
+          "title": "専決処分の承認を求めることについて",
+          "result": "原案承認",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-gian-77",
+          "number": "議案第77号",
+          "title": "三浦市非常勤職員の報酬及び費用弁償に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-gian-78",
+          "number": "議案第78号",
+          "title": "三浦市職員の給与に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-gian-79",
+          "number": "議案第79号",
+          "title": "三浦市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-gian-80",
+          "number": "議案第80号",
+          "title": "三浦市特別職の職員の給与及び旅費に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-gian-81",
+          "number": "議案第81号",
+          "title": "三浦市病院事業管理者の給与及び旅費に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-gian-82",
+          "number": "議案第82号",
+          "title": "三浦市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-gian-83",
+          "number": "議案第83号",
+          "title": "三浦市市税条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-gian-84",
+          "number": "議案第84号",
+          "title": "三浦市学校給食共同調理場設置条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-gian-85",
+          "number": "議案第85号",
+          "title": "三浦市南下浦コミュニティセンター条例の一部を改正する条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-gian-86",
+          "number": "議案第86号",
+          "title": "三浦市下水道条例の一部を改正する条例",
+          "result": "原案可決",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-gian-87",
+          "number": "議案第87号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-gian-88",
+          "number": "議案第88号",
+          "title": "令和8年度三浦市一般会計補正予算（第6号）",
+          "result": "原案可決",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-gian-89",
+          "number": "議案第89号",
+          "title": "令和8年度三浦市国民健康保険事業特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-gian-90",
+          "number": "議案第90号",
+          "title": "令和8年度三浦市後期高齢者医療事業特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-gian-91",
+          "number": "議案第91号",
+          "title": "令和8年度三浦市介護保険事業特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-gian-92",
+          "number": "議案第92号",
+          "title": "令和8年度三浦市市場事業特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-gian-93",
+          "number": "議案第93号",
+          "title": "令和8年度三浦市公共下水道事業会計補正予算（第3号）",
+          "result": "原案可決",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-gian-94",
+          "number": "議案第94号",
+          "title": "財産の取得について",
+          "result": "原案可決",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-gian-95",
+          "number": "議案第95号",
+          "title": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
+          "result": "原案同意",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-shimon-2",
+          "number": "諮問第2号",
+          "title": "人権擁護委員の推薦について",
+          "result": "異議なき旨答申",
+          "vote": "全会一致",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-ikensho-4",
+          "number": "意見書案第4号",
+          "title": "非核三原則の尊重と堅持を求める意見書",
+          "result": "原案可決",
+          "vote": "賛成多数",
+          "summary": "陳情8-16（国に「非核三原則」の尊重と堅持を求める意見書の提出を求める陳情書）は総務経済常任委員会で「了承できるもの」とされ、意見書案が賛成多数で可決されました。",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-6-2-0",
+          "number": "陳情6-2",
+          "title": "陳情書（公用車の運行について）",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-6-9-1",
+          "number": "陳情6-9",
+          "title": "陳情書（市職員の倫理審査請求ができるシステムの構築について）",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-6-15-2",
+          "number": "陳情6-15",
+          "title": "百条委員会の設置を求める陳情書",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-6-24-3",
+          "number": "陳情6-24",
+          "title": "陳情書（市職員が事実や記録と違う発言を行った場合への対策について）",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-6-25-4",
+          "number": "陳情6-25",
+          "title": "陳情書（三崎漁港利活用プロジェクトにおける基本協定締結について）",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-7-7-5",
+          "number": "陳情7-7",
+          "title": "「最低賃金の改善と中小企業支援の拡充を求める意見書」の採択を求める陳情書",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-7-8-6",
+          "number": "陳情7-8",
+          "title": "「最低賃金の改善と中小企業支援の拡充を求める意見書」の採択を求める陳情書",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-7-9-7",
+          "number": "陳情7-9",
+          "title": "陳情書（三崎漁港利活用プロジェクトにおける基本協定締結予定の企業の考える計画が実現可能か？確認していただきたい）",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-7-10-8",
+          "number": "陳情7-10",
+          "title": "陳情書（特別委員会の設置を求める陳情）",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-7-19-9",
+          "number": "陳情7-19",
+          "title": "「再審法改正を求める意見書」採択に関する陳情",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-7-21-10",
+          "number": "陳情7-21",
+          "title": "去る7月30日に発生した津波警報への三浦市の対応の検証・対処を行うため調査特別委員会の設置を求める陳情書",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-8-1-11",
+          "number": "陳情8-1",
+          "title": "市政の「正常化」についての陳情書",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-8-5-12",
+          "number": "陳情8-5",
+          "title": "地方財政の充実・強化を求める意見書を国に提出することを求める陳情書",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-8-16-13",
+          "number": "陳情8-16",
+          "title": "国に「非核三原則」の尊重と堅持を求める意見書の提出を求める陳情書",
+          "result": "了承できるもの",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-8-17-14",
+          "number": "陳情8-17",
+          "title": "陳情書（避難場所の確保等）",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-8-18-15",
+          "number": "陳情8-18",
+          "title": "陳情に対してきちんとした審議ならびに審議日程の事前連絡および委員会の中継・録画映像配信を求める陳情書",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-5-13-16",
+          "number": "陳情5-13",
+          "title": "陳情書（市職員の従事した職務の内容や経過の記録について）",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-6-4-17",
+          "number": "陳情6-4",
+          "title": "新井城址水源洞窟・及び周辺部調査についての陳情書",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-6-5-18",
+          "number": "陳情6-5",
+          "title": "新井城記念碑設置についての陳情書",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-6-6-19",
+          "number": "陳情6-6",
+          "title": "陳情書（教育長の儀礼的交際に係る基準について）",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-6-29-20",
+          "number": "陳情6-29",
+          "title": "女性差別撤廃条約選択議定書の批准を求める意見書の提出を求める陳情",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-7-16-21",
+          "number": "陳情7-16",
+          "title": "マイナ保険証の保有の有無にかかわらず、国民健康保険加入者全員に資格確認書を発行することを求める陳情",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-7-17-22",
+          "number": "陳情7-17",
+          "title": "マイナ保険証の有無にかかわらず、国保加入者全員に資格確認書を発行する手続きを行わせるための対応を求める意見書を国に対して提出することを求める陳情",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-7-24-23",
+          "number": "陳情7-24",
+          "title": "陳情書（名向小学校体育館のトイレをバリアフリーにしていただきたい）",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-7-25-24",
+          "number": "陳情7-25",
+          "title": "市内小中学校の施設環境の早急な改善を求める陳情",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-7-30-25",
+          "number": "陳情7-30",
+          "title": "安全・安心の医療・介護提供体制を守るため、すべてのケア労働者の処遇改善につながる報酬10％以上の引き上げを求める陳情書",
+          "result": "審議未了",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-7-31-26",
+          "number": "陳情7-31",
+          "title": "夜勤規制と大幅増員で安全・安心の医療・介護の実現を求める陳情書",
+          "result": "審議未了",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-7-32-27",
+          "number": "陳情7-32",
+          "title": "介護保険制度の抜本改善、大幅な処遇改善を求める陳情書",
+          "result": "審議未了",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-7-37-28",
+          "number": "陳情7-37",
+          "title": "国に私学助成の拡充を求める意見書の提出を求める陳情",
+          "result": "審議未了",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-8-2-29",
+          "number": "陳情8-2",
+          "title": "初声町和田小谷戸地区の擁壁上のフェンス増設設置並びに擁壁下の通学路及び道路の安全確保に関する陳情書",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-8-3-30",
+          "number": "陳情8-3",
+          "title": "陳情書（教育委員会に、発言についての根拠をデータで示すように求める陳情）",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-8-7-31",
+          "number": "陳情8-7",
+          "title": "公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-8-13-32",
+          "number": "陳情8-13",
+          "title": "重度障害者の医療費助成に関して障害者福祉施策における令和9年度予算についての陳情",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-8-14-33",
+          "number": "陳情8-14",
+          "title": "移動困難者の通院対策に関して障害者福祉施策における令和9年度予算についての陳情",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-8-15-34",
+          "number": "陳情8-15",
+          "title": "OTC類似薬の追加負担実施を見送ることを求める意見書提出の陳情",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-8-19-35",
+          "number": "陳情8-19",
+          "title": "夜勤規制と大幅増員で安全・安心の医療・介護の実現を求める陳情書",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-8-20-36",
+          "number": "陳情8-20",
+          "title": "安全・安心の医療・介護提供体制を守るため、医療・介護・障害福祉等報酬のさらなる引き上げを求める陳情書",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-8-21-37",
+          "number": "陳情8-21",
+          "title": "国に私学助成の拡充を求める意見書の提出を求める陳情",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-8-22-38",
+          "number": "陳情8-22",
+          "title": "神奈川県に私学助成の拡充を求める意見書の提出を求める陳情",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        },
+        {
+          "id": "2026-12-regular4-chinjo-8-23-39",
+          "number": "陳情8-23",
+          "title": "人権擁護委員候補者の公正・透明な選考および相談・申出者に対する適正な対応を求める陳情書",
+          "result": "継続審査",
+          "sourceUrl": "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
+          "detailStatus": "pending"
+        }
+      ],
       "questions": [
         {
           "member": "草間道治",
@@ -1788,6 +2317,7 @@
         }
       ],
       "sourceUrls": [
+        "https://www.city.miura.kanagawa.jp/material/files/group/44/shinngikekka.pdf",
         "https://www.city.miura.kanagawa.jp/soshiki/gikaijimukyoku/643/411.html",
         "https://www.city.miura.kanagawa.jp/material/files/group/44/R8-4ippansitumon.pdf"
       ]
@@ -1797,7 +2327,7 @@
       "name": "令和9年第1回定例会（開催予定）",
       "type": "定例会",
       "status": "upcoming",
-      "overview": "次回定例会は3月に開かれる予定です。資料は入れていません。",
+      "overview": "令和9年第1回定例会は2027年2月24日（施政方針）から3月18日（議案審議）まで開かれる予定です。一般質問は2月25・26日と3月1日の予定です。資料は入れていません。",
       "bills": [],
       "questions": [],
       "sourceUrls": [
